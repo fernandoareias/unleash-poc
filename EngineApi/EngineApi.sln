@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EngineApi", "EngineApi\EngineApi.csproj", "{1DA480CE-1527-47A7-B5BF-63F18B74BCFC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1DA480CE-1527-47A7-B5BF-63F18B74BCFC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1DA480CE-1527-47A7-B5BF-63F18B74BCFC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1DA480CE-1527-47A7-B5BF-63F18B74BCFC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1DA480CE-1527-47A7-B5BF-63F18B74BCFC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

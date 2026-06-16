@@ -1,0 +1,49 @@
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: unleash
+      POSTGRES_USER: unleash
+      POSTGRES_PASSWORD: unleash_password
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U unleash"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  unleash:
+    image: unleashorg/unleash-server:latest
+    ports:
+      - "4242:4242"
+    environment:
+      DATABASE_URL: postgresql://unleash:unleash_password@postgres:5432/unleash
+      DATABASE_SSL: "false"
+      LOG_LEVEL: warn
+      INIT_CLIENT_API_TOKENS: "*:development.9e72a0c5b679f31d3c2546e7122c484580b55eac9bcaffacb98584a9"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://localhost:4242/health || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  engineapi:
+    build:
+      context: ./EngineApi
+      dockerfile: Dockerfile
+    ports:
+      - "8080:8080"
+    environment:
+      ASPNETCORE_URLS: "http://+:8080"
+      Unleash__Server: "http://unleash:4242/api/"
+      Unleash__Token: "*:development.9e72a0c5b679f31d3c2546e7122c484580b55eac9bcaffacb98584a9"
+    depends_on:
+      unleash:
+        condition: service_healthy
+
+volumes:
+  postgres_data:

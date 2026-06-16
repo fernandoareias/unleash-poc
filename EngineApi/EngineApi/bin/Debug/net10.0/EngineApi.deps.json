@@ -1,0 +1,111 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "EngineApi/1.0.0": {
+        "dependencies": {
+          "Unleash.Client": "6.2.1"
+        },
+        "runtime": {
+          "EngineApi.dll": {}
+        }
+      },
+      "Google.FlatBuffers/25.2.10": {
+        "runtime": {
+          "lib/net8.0/Google.FlatBuffers.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "LaunchDarkly.EventSource/5.3.0": {
+        "dependencies": {
+          "LaunchDarkly.Logging": "2.0.0"
+        },
+        "runtime": {
+          "lib/netstandard2.0/LaunchDarkly.EventSource.dll": {
+            "assemblyVersion": "5.3.0.0",
+            "fileVersion": "5.3.0.0"
+          }
+        }
+      },
+      "LaunchDarkly.Logging/2.0.0": {
+        "runtime": {
+          "lib/netcoreapp3.1/LaunchDarkly.Logging.dll": {
+            "assemblyVersion": "2.0.0.0",
+            "fileVersion": "2.0.0.0"
+          }
+        }
+      },
+      "Unleash.Client/6.2.1": {
+        "dependencies": {
+          "LaunchDarkly.EventSource": "5.3.0",
+          "Unleash.Yggdrasil": "1.3.0"
+        },
+        "runtime": {
+          "lib/net6.0/Unleash.Client.dll": {
+            "assemblyVersion": "6.2.1.0",
+            "fileVersion": "6.2.1.0"
+          }
+        }
+      },
+      "Unleash.Yggdrasil/1.3.0": {
+        "dependencies": {
+          "Google.FlatBuffers": "25.2.10"
+        },
+        "runtime": {
+          "lib/net6.0/Yggdrasil.Engine.dll": {
+            "assemblyVersion": "1.3.0.0",
+            "fileVersion": "1.3.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "EngineApi/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Google.FlatBuffers/25.2.10": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-z3ykbSRsy6oqMzeZ84a+K8rnMJ/ysVikar8r2yUhHz0HSxIjBpj53mZvpu6LjLEm5fLLWQsCdelJwL1nu7lloA==",
+      "path": "google.flatbuffers/25.2.10",
+      "hashPath": "google.flatbuffers.25.2.10.nupkg.sha512"
+    },
+    "LaunchDarkly.EventSource/5.3.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-i++YvdrzvTc1tOxfVreU2yjo/E+iTFcVtwiB4PZ/3uTouNdhABLbJfz1jmGN3jmnvJKWhsMeEZLZM0dzkI+PXQ==",
+      "path": "launchdarkly.eventsource/5.3.0",
+      "hashPath": "launchdarkly.eventsource.5.3.0.nupkg.sha512"
+    },
+    "LaunchDarkly.Logging/2.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-lsLKNqAZ7HIlkdTIrf4FetfRA1SUDE3WlaZQn79aSVkLjYWEhUhkDDK7hORGh4JoA3V2gXN+cIvJQax2uR/ijA==",
+      "path": "launchdarkly.logging/2.0.0",
+      "hashPath": "launchdarkly.logging.2.0.0.nupkg.sha512"
+    },
+    "Unleash.Client/6.2.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-udgEaIFi95JYT9yzc/4+X06js1DRdBKR5eJEkwZ/+YaH1FjtQdKNHmYtGbcdkB17gibQEUPK7cf26+ll0tNY+g==",
+      "path": "unleash.client/6.2.1",
+      "hashPath": "unleash.client.6.2.1.nupkg.sha512"
+    },
+    "Unleash.Yggdrasil/1.3.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-VTvbhdHvb5Sg0H3owrR3rjwErTlHTYmki0GKoMkwTgecCo/Qgzp+suhYENHANWwMjBA0YoF43lFdAGp2DOD4Sg==",
+      "path": "unleash.yggdrasil/1.3.0",
+      "hashPath": "unleash.yggdrasil.1.3.0.nupkg.sha512"
+    }
+  }
+}
